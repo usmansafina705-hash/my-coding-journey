@@ -1,2 +1,2 @@
-# my-coding-journey
-My Python learning journey
+# My-coding-journey
+A simple Snake, Water, Gun game built using Python as part of my beginner programming journey.
